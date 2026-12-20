@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project Shelf: an unofficial profile prototype</title>
+<meta name="description" content="Unofficial student prototype with made-up data: pin, filter and share the right projects from a long profile.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23173b2f'/><path d='M7 22h18M9 10h4v10H9zM15 7h4v13h-4z' stroke='%23fff' stroke-width='2' fill='none'/></svg>">
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<p class="notice"><b>Unofficial prototype.</b> Not made or endorsed by Handshake. The student and every project are made up.</p>
+<div class="app">
+  <nav class="side" aria-label="Main">
+    <div class="mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="28"><path d="M6 24h20M9 10h4v12H9zM16 6h4v16h-4z" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></div>
+    <span class="nav">Skills</span><span class="nav">Showcase</span><span class="nav on" aria-current="page">Profile</span>
+  </nav>
+  <div class="body">
+    <header class="top"><h1>Profile</h1>
+      <div class="seg" role="group" aria-label="Compare versions"><button id="before">Today's list</button><button id="after">With Project Shelf</button></div>
+    </header>
+    <div class="cols">
+      <aside class="card"><div class="avatar" aria-hidden="true" id="av"></div><h2 id="nm"></h2><p id="ln"></p><hr><h3>About</h3><p id="ab"></p></aside>
+      <main id="main"></main>
+    </div>
+  </div>
+</div>
+<div class="toast" role="status" aria-live="polite" id="toast"></div>
+<script src="data.js"></script><script src="app.js"></script></body></html>
